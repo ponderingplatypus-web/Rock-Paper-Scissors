@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="scoreboard">
+      <div class="score">
+        <span class="label">You</span>
+        <span class="value" id="player-score">0</span>
+      </div>
+      <div class="score">
+        <span class="label">Ties</span>
+        <span class="value" id="tie-score">0</span>
+      </div>
+      <div class="score">
+        <span class="label">CPU</span>
+        <span class="value" id="cpu-score">0</span>
+      </div>
+    </div>
+
+    <div class="arena">
+      <div class="side">
+        <p class="side-label">You</p>
+        <div class="choice" id="player-choice">?</div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="side">
+        <p class="side-label">CPU</p>
+        <div class="choice" id="cpu-choice">?</div>
+      </div>
+    </div>
+
+    <p class="result" id="result">Pick a move to start!</p>
+
+    <div class="buttons">
+      <button class="btn" data-move="rock" title="Rock">✊</button>
+      <button class="btn" data-move="paper" title="Paper">✋</button>
+      <button class="btn" data-move="scissors" title="Scissors">✌️</button>
+    </div>
+
+    <button class="reset-btn" id="reset-btn">Reset Score</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
